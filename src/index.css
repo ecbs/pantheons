@@ -1,0 +1,26 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f5f0e8;
+  overflow: hidden;
+}
+
+.react-flow__controls button {
+  background: #1a1a2e !important;
+  border-color: #333 !important;
+  color: #888 !important;
+}
+
+.react-flow__controls button:hover {
+  background: #2a2a3e !important;
+  color: #fff !important;
+}
+
+.react-flow__attribution {
+  display: none;
+}
